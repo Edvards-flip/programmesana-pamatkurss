@@ -2,3 +2,4 @@
 vards = input("Ievadi varoņa vārdu: ")
 speks = int(input("Uzbrukuma spēks: "))
 veiksme = float(input("Veiksmes koeficients: "))
+
