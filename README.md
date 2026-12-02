@@ -60,3 +60,9 @@ Formulā izmantotie mainīgie ir norādīti tabulā.
 ### | Liela vērtību kopa  | 500         | 125               | 500 - 125 | 375                   |
 
 Secinājums: formulu ir vērts pārbaudīt pirms visas programmas rakstīšanas, lai laikus pamanītu kļūdas aprēķinā un pārliecinātos, ka rezultāti ir loģiski.
+
+## Skaitļu duelītis
+
+### Palaid programmu ar komandu: rezultats = (speks ** 2) * veiksme + speks
+
+### Darba vietu iekārtoju ergonomiski: sēžu ar taisnu muguru un novietoju ekrānu acu augstumā.
